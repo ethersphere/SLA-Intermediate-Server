@@ -11,11 +11,11 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "axios": "^1.6.2",
+    "axios": "^1.20.0",
     "dotenv": "^16.3.1",
-    "express": "^4.22.0",
-    "mongodb": "^6.3.0",
-    "mongoose": "^8.0.3",
+    "express": "^4.22.3",
+    "mongodb": "^7.10.1",
+    "mongoose": "^9.13.6",
     "nodemon": "^3.0.2",
     "save": "^2.9.0"
   }
